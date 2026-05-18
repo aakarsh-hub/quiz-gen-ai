@@ -1,0 +1,11 @@
+langchain==0.2.11
+langchain-openai==0.1.17
+langchain-community==0.2.10
+langchain-core==0.2.23
+openai==1.35.0
+python-dotenv==1.0.1
+pypdf==4.3.1
+beautifulsoup4==4.12.3
+requests==2.32.3
+pydantic==1.10.17
+pytest==8.2.2
